@@ -1,0 +1,31 @@
+# KURUKSHETRA — requirements (version-conflict-free)
+# Uses groq Python client directly — no langchain-groq wrapper needed
+
+# Groq direct client
+# Use a version compatible with the current OpenAI client API; older Groq installs
+# can trigger the unexpected 'proxies' kwarg error during client construction.
+groq>=0.13.0,<1.0
+openai>=1.55.0,<2.0
+
+# LangChain (for tools + agent framework only, NOT for LLM calls)
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-community==0.2.16
+
+# Embeddings — CPU, ~80MB one-time download
+sentence-transformers==3.0.1
+
+# Vector store
+chromadb==0.5.5
+
+# Relationship graph
+networkx==3.3
+
+# Frontend
+streamlit==1.38.0
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.8.2
+rich==13.7.1
+numpy==1.26.4

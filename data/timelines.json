@@ -1,0 +1,72 @@
+[
+  {
+    "id": "karna_joins_pandavas",
+    "title": "What if Karna Joined the Pandavas?",
+    "trigger_character": "karna",
+    "trigger_condition": "trust > 65",
+    "description": "Kunti's revelation reaches Karna before Duryodhana's bond grows unbreakable. The greatest warrior of his age takes his rightful place.",
+    "prompt_injection": "In this alternate timeline, Karna has learned his true identity as Kunti's firstborn son before the war. He is considering whether to join the Pandavas. His loyalty to Duryodhana wars with his desire to claim his true heritage. How does this change the dynamics of the coming war?",
+    "consequences": {
+      "karna": {"trust": 30, "loyalty": -40},
+      "duryodhana": {"anger": 50, "loyalty": -60},
+      "arjuna": {"trust": 20, "respect": 15}
+    },
+    "story_update": "The cosmic scales shift. In this world, the Vasavi Shakti will be aimed at Duryodhana's enemies — not his."
+  },
+  {
+    "id": "draupadi_forgives",
+    "title": "What if Draupadi Forgave Duryodhana?",
+    "trigger_character": "duryodhana",
+    "trigger_condition": "anger < 30",
+    "description": "The princess of fire chooses compassion over revenge. Her vow of revenge was the spark that made war inevitable.",
+    "prompt_injection": "In this alternate timeline, after the dice game humiliation, Draupadi accepts Dhritarashtra's apology and releases her vow of revenge. The Pandavas accept a peace settlement. How does Duryodhana respond to this unexpected mercy?",
+    "consequences": {
+      "duryodhana": {"anger": -30, "respect": 20},
+      "krishna": {"trust": 10},
+      "arjuna": {"anger": -15}
+    },
+    "story_update": "The thread of war loosens. A fragile peace settles over Hastinapura — but for how long?"
+  },
+  {
+    "id": "bhishma_king",
+    "title": "What if Bhishma Became King?",
+    "trigger_character": "krishna",
+    "trigger_condition": "respect > 70",
+    "description": "The grandsire's terrible vow is never taken. Bhishma, son of Ganga, rules Hastinapura with iron wisdom.",
+    "prompt_injection": "In this alternate timeline, the young Devavrata (later Bhishma) never took his vow of celibacy. He became King of Hastinapura. How would his rule have changed the trajectory of the Kuru dynasty?",
+    "consequences": {
+      "krishna": {"respect": 10},
+      "arjuna": {"trust": 10},
+      "karna": {"respect": 20}
+    },
+    "story_update": "History rewrites itself from the root. The Kuru dynasty never split. Pandavas and Kauravas were never born."
+  },
+  {
+    "id": "karna_reveals_identity",
+    "title": "What if Karna Revealed His Identity Before War?",
+    "trigger_character": "karna",
+    "trigger_condition": "trust > 55 and respect > 60",
+    "description": "Karna speaks the truth about his birth in front of the Kaurava assembly, forcing a political reckoning.",
+    "prompt_injection": "Karna stands before the Kaurava assembly and announces publicly that he is Kunti's firstborn son — the eldest Pandava. Duryodhana is stunned. The entire political calculation of the war shifts. What happens next?",
+    "consequences": {
+      "karna": {"trust": 15, "anger": 20},
+      "duryodhana": {"anger": 40, "loyalty": -30},
+      "arjuna": {"trust": 25, "respect": 20}
+    },
+    "story_update": "The secret that gods kept hidden tears open. Nothing will ever be the same."
+  },
+  {
+    "id": "krishna_fights",
+    "title": "What if Krishna Picked Up a Weapon?",
+    "trigger_character": "krishna",
+    "trigger_condition": "trust > 75 and respect > 80",
+    "description": "Krishna swore to carry no weapons. But what if his hand was forced? The divine enters the mortal conflict directly.",
+    "prompt_injection": "In this alternate timeline, Krishna breaks his vow during a critical moment and personally fights, changing the entire course of the war with his divine power. What cosmic consequences follow from a god entering the battlefield?",
+    "consequences": {
+      "krishna": {"trust": 20, "anger": 10},
+      "arjuna": {"respect": 30},
+      "duryodhana": {"anger": 20, "trust": -10}
+    },
+    "story_update": "The veil between the divine and mortal shatters. The universe holds its breath as Sudarshana Chakra leaves its finger."
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "karna_tournament",
+    "title": "The Tournament of Hastinapura",
+    "description": "Young Karna arrives at the royal tournament and challenges Arjuna. Kripa demands he prove his royal lineage. Duryodhana immediately crowns him king of Anga.",
+    "characters_involved": ["karna", "arjuna", "duryodhana"],
+    "choices": [
+      {
+        "id": "support_karna",
+        "text": "Stand up for Karna's right to compete regardless of birth",
+        "effects": {"karna_trust": 20, "duryodhana_trust": 10, "arjuna_respect": 5}
+      },
+      {
+        "id": "support_establishment",
+        "text": "Uphold the rules — birth determines eligibility for royal tournaments",
+        "effects": {"karna_anger": 25, "arjuna_trust": 5, "duryodhana_anger": 15}
+      },
+      {
+        "id": "stay_neutral",
+        "text": "Observe without taking a side",
+        "effects": {"karna_respect": 5}
+      }
+    ]
+  },
+  {
+    "id": "dice_game",
+    "title": "The Dice Game at Hastinapura",
+    "description": "Shakuni's loaded dice have stripped Yudhishthira of his kingdom, brothers, and Draupadi. Dushasana drags Draupadi into the assembly hall. You are present in the court.",
+    "characters_involved": ["duryodhana", "karna", "arjuna"],
+    "choices": [
+      {
+        "id": "intervene",
+        "text": "Intervene and demand the game be declared void",
+        "effects": {"duryodhana_anger": 30, "karna_respect": 15, "arjuna_trust": 25}
+      },
+      {
+        "id": "support_duryodhana",
+        "text": "The rules of the game must stand — gambling debts are real",
+        "effects": {"duryodhana_trust": 20, "karna_anger": 10, "arjuna_anger": 30}
+      },
+      {
+        "id": "appeal_to_dhritarashtra",
+        "text": "Appeal to the blind king to restore Draupadi's honor",
+        "effects": {"duryodhana_anger": 15, "karna_trust": 10, "arjuna_trust": 20}
+      }
+    ]
+  },
+  {
+    "id": "krishna_peace_mission",
+    "title": "Krishna's Peace Mission",
+    "description": "Krishna arrives at Hastinapura as peace ambassador for the Pandavas. He offers Duryodhana five villages in exchange for peace. Duryodhana refuses. Krishna asks you — the observer — for your counsel.",
+    "characters_involved": ["krishna", "duryodhana", "arjuna"],
+    "choices": [
+      {
+        "id": "urge_peace",
+        "text": "Urge Duryodhana to accept — five villages is a small price for peace",
+        "effects": {"duryodhana_anger": 20, "krishna_trust": 15, "arjuna_trust": 15}
+      },
+      {
+        "id": "support_duryodhana_pride",
+        "text": "Duryodhana is right — the Pandavas forfeited their rights in the dice game",
+        "effects": {"duryodhana_trust": 25, "krishna_respect": -10, "arjuna_anger": 20}
+      },
+      {
+        "id": "propose_alternative",
+        "text": "Propose a different arrangement — Pandavas serve Duryodhana as vassals",
+        "effects": {"duryodhana_respect": 10, "krishna_anger": 5, "arjuna_anger": 35}
+      }
+    ]
+  },
+  {
+    "id": "night_before_war",
+    "title": "The Night Before Kurukshetra",
+    "description": "The night before the great war. Two armies face each other on the vast plain. You find Karna alone, staring at the Pandava camp — the camp of his brothers, though he'll never admit it.",
+    "characters_involved": ["karna"],
+    "choices": [
+      {
+        "id": "reveal_truth",
+        "text": "Tell Karna you know his true identity — he is Kunti's son",
+        "effects": {"karna_trust": 30, "karna_anger": 10}
+      },
+      {
+        "id": "honor_loyalty",
+        "text": "Honor his loyalty to Duryodhana — that is the most Karna quality",
+        "effects": {"karna_respect": 20, "karna_loyalty": 10}
+      },
+      {
+        "id": "ask_about_arjuna",
+        "text": "Ask him honestly — does he fear facing Arjuna tomorrow?",
+        "effects": {"karna_trust": 15, "karna_anger": 5}
+      }
+    ]
+  }
+]
