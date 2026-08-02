@@ -2,7 +2,7 @@
 ### Agentic AI Narrative Engine 
 
 > *An AI-powered interactive story engine built on the ancient Indian epic Mahabharata.*  
-> Talk to legendary characters, make decisions that reshape alliances, and watch AI agents reason, use tools, and message each other — all for free, no GPU needed.
+> Talk to legendary characters, make decisions that reshape alliances, and watch AI agents reason, use tools, and message each other
 
 ---
 
@@ -31,7 +31,7 @@ GROQ_API_KEY=gsk_abc123xyz...your_real_key
 
 ### STEP 3 — Install Python
 
->=3.10
+3.10 OR NEWER
 
 
 
@@ -78,7 +78,7 @@ python scripts/setup.py
 Embedding corpus into ChromaDB... (CPU, ~20s first time)
 ✓ 42 chunks stored in ChromaDB
 ✓ RAG retrieval working
-✓ Groq API working. Response: Jai Shri Krishna
+✓ Groq API working.
 ✓ All checks passed!
 Launch the app: streamlit run ui/app.py
 ```
